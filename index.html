@@ -1,169 +1,213 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trebako / Trebako Finance – Datenschutz / Privacy · Impressum</title>
-<meta name="robots" content="noindex">
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* Alte Links auf die Rechtstexte (z. B. aus App oder App Store: …/#impressum, …/#en, …/#finance-datenschutz) leiten auf die Rechtstexte weiter. */
+(function(){var h=(location.hash||"").replace("#","").toLowerCase();
+if(/^(en|privacy|datenschutz|impressum|legal-notice|(finance|fin)(-.*)?)$/.test(h)){location.replace("rechtliches.html#"+h);}})();
+</script>
+<title>Guhlemann Systems – Software für iPhone, iPad und Mac</title>
+<meta name="description" content="Guhlemann Systems entwickelt und veröffentlicht Software für Apple-Geräte. Apps: Trebako (Lagerbestand &amp; Verfallsdaten) und Trebako Finance (Buchführung &amp; Rechnungen).">
+<meta name="theme-color" content="#F1F1EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Guhlemann Systems">
+<meta property="og:description" content="Software für iPhone, iPad und Mac: Trebako und Trebako Finance.">
+<meta property="og:image" content="assets/og.jpg">
 <style>
-body{margin:0;background:#ffffff;color:#1d1d1f;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-header{background:#ffffff;border-bottom:1px solid #d2d2d7}
-.bar{max-width:760px;margin:0 auto;padding:12px 16px}
-.titel{font-weight:700;font-size:18px;display:block;margin-bottom:8px}
-.gruppe{display:inline-block;background:#f2f2f7;border-radius:9px;padding:2px;margin:0 8px 6px 0}
-.gruppe button{border:0;background:transparent;color:#1d1d1f;font:inherit;font-size:15px;padding:5px 14px;border-radius:7px;cursor:pointer}
-.gruppe button.an{background:#ffffff;box-shadow:0 1px 3px rgba(0,0,0,.3);font-weight:600}
-main{max-width:760px;margin:0 auto;padding:8px 16px 64px}
-h2{font-size:27px;margin:20px 0 10px}h3{font-size:18px;margin:28px 0 4px}
-a{color:#0a67d8}ul{padding-left:22px}
-@media (prefers-color-scheme:dark){
-body,header{background:#1c1c1e;color:#f2f2f7}header{border-bottom-color:#3a3a3c}
-.gruppe{background:#2c2c2e}.gruppe button{color:#f2f2f7}.gruppe button.an{background:#48484a}a{color:#4da3ff}}
-</style></head>
+:root{--bg:#F1F1EE;--card:#ffffff;--ink:#111111;--muted:#5b5b57;--line:#dcdcd6;--acc:#2B50E6;--acc-ink:#ffffff;--chip:#e8e8e3;--maxw:1120px}
+@media (prefers-color-scheme:dark){:root{--bg:#161616;--card:#202020;--ink:#f4f4f1;--muted:#a3a39e;--line:#33332f;--acc:#7C92E8;--acc-ink:#101010;--chip:#2b2b29}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.brand img{width:30px;height:30px;border-radius:7px;display:block}
+.nav .sp{flex:1}
+.nav a.l{text-decoration:none;font-size:15px;color:var(--muted)}
+.nav a.l:hover{color:var(--ink)}
+.lang{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;font:inherit;font-size:13px;padding:3px 11px;cursor:pointer}
+@media (max-width:640px){.nav a.l{display:none}}
+.hero{padding:28px 0 8px}
+.hero picture,.hero img{display:block;width:100%;height:auto}
+.hero .frame{border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.lead{max-width:720px;margin:34px auto 0;text-align:center}
+.lead p{font-size:clamp(20px,2.6vw,26px);line-height:1.4;letter-spacing:-.01em;margin:0 0 24px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;border:1px solid var(--line)}
+.btn.p{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.btn:hover{filter:brightness(1.07)}
+section{padding:72px 0 0}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}
+.sub{color:var(--muted);max-width:640px;margin:0 0 34px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+@media (max-width:820px){.apps{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.ah{display:flex;gap:16px;align-items:center}
+.tile{width:64px;height:64px;border-radius:22.4%;flex:none;display:block;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.card h3{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.01em}
+.card .st{margin:2px 0 0;color:var(--muted);font-size:15px}
+.card p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:4px 0 0;list-style:none}
+.tags li{background:var(--chip);border-radius:999px;font-size:13.5px;padding:3px 12px}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted);margin-left:6px;vertical-align:middle}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:10px;align-items:center}
+.acts .lnk{font-size:15px;color:var(--muted)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:820px){.three{grid-template-columns:1fr}}
+.three div{border-top:2px solid var(--ink);padding-top:14px}
+.three h3{margin:0 0 6px;font-size:19px}
+.three p{margin:0;color:var(--muted);font-size:16px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:start}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:22px}}
+.about p{margin:0 0 14px}
+.note{color:var(--muted);font-size:15px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+.contact p{margin:0 0 6px}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:14.5px}
+.fr{display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.fr .sp{flex:1}
+footer a{text-decoration:none}footer a:hover{color:var(--ink);text-decoration:underline}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+</style>
+</head>
 <body>
-<header><div class="bar">
-<span class="titel" id="titel">Trebako</span>
-<span>
-<span class="gruppe" role="group" aria-label="App" id="apps">
-<button type="button" data-app="lager" class="an">Trebako</button>
-<button type="button" data-app="fin">Trebako Finance</button></span>
-<span class="gruppe" role="group" aria-label="Seite / Page" id="seiten">
-<button type="button" data-sec="dat" class="an">Datenschutz</button>
-<button type="button" data-sec="imp">Impressum</button></span>
-<span class="gruppe" role="group" aria-label="Sprache / Language" id="sprachen">
-<button type="button" data-l="de" class="an">Deutsch</button>
-<button type="button" data-l="en">English</button></span>
-</span></div></header>
+<header><div class="wrap nav">
+<a class="brand" href="./" aria-label="Guhlemann Systems"><img src="assets/favicon.svg" alt="">Guhlemann Systems</a>
+<span class="sp"></span>
+<a class="l" href="#apps" data-t="n_apps">Apps</a>
+<a class="l" href="#ueber" data-t="n_about">Über uns</a>
+<a class="l" href="#kontakt" data-t="n_contact">Kontakt</a>
+<button class="lang" id="lang" type="button" aria-label="Sprache / Language">EN</button>
+</div></header>
+
 <main>
-<div class="lang" lang="de" data-lang="de">
-<section id="datenschutz" data-app="lager" data-sec="dat"><h2>Datenschutzerklärung</h2>
-<h3>1. Kurzfassung</h3>
-<p>Trebako speichert alle Daten standardmäßig ausschließlich lokal auf Ihrem Gerät. Nur wenn Sie die iCloud-Synchronisierung selbst einschalten (optional, standardmäßig aus), werden Ihre Daten über Apples iCloud zwischen Ihren Geräten abgeglichen. Der Anbieter der App erhebt, empfängt und speichert keine personenbezogenen Daten und hat keinen Zugriff auf Ihre iCloud-Daten.</p>
-<p>Die App benötigt kein Benutzerkonto, enthält keine Werbung, kein Tracking, keine Analyse-Werkzeuge und keine Software von Drittanbietern. Ohne iCloud-Synchronisierung und ohne Kaufvorgänge (Vollversion, Trinkgeld) stellt die App keine Verbindung zum Internet her.</p>
-<h3>2. Anbieter der App</h3>
-<p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland<br>E-Mail: support.lager@icloud.com</p>
-<h3>3. Wer ist für die Daten in der App verantwortlich?</h3>
-<p>Wer die App einsetzt (z. B. eine Praxis, eine Einrichtung oder ein Unternehmen), entscheidet selbst, welche Daten er eingibt, und ist dafür Verantwortlicher im Sinne von Art. 4 Nr. 7 DSGVO. Der Anbieter hat auf diese Daten keinen Zugriff und ist weder Verantwortlicher noch Auftragsverarbeiter dieser Daten.</p>
-<h3>4. Welche Daten verarbeitet die App?</h3>
-<ul><li>Bestandsdaten: Lager, Unterlager, Artikel, Artikelnummern, Chargennummern, Ablaufdaten, Mengen, Sollbestände und Verbrauchsbuchungen. Diese Daten haben in der Regel keinen Personenbezug.</li><li>Angaben zum Unternehmen (optional): Name und Anschrift. Sie erscheinen im PDF-Bericht.</li><li>Änderungsprotokoll: Zu jeder Änderung speichert die App den Zeitpunkt und die Art der Änderung. Tragen Sie in den Einstellungen einen Benutzernamen ein, wird dieser zusätzlich vermerkt. Der Gerätename wird nur gespeichert, wenn Sie das in den Einstellungen einschalten (standardmäßig aus). Benutzer- und Gerätename können einen Personenbezug haben.</li><li>Berichtsarchiv: Kopien der erstellten PDF-Berichte mit Dokument-ID und Prüfsumme.</li><li>Sicherungen: Kopien aller Daten als Datei, auf Wunsch mit Passwort verschlüsselt.</li><li>Einstellungen der App, z. B. Sprache und Darstellung.</li></ul>
-<p>Bitte tragen Sie keine Patientendaten und keine sonstigen sensiblen personenbezogenen Daten in die App ein, auch nicht in Freitextfelder wie „Notiz“ oder „Maßnahme / Bemerkung“. Die App ist dafür nicht vorgesehen.</p>
-<h3>5. Zugriff auf Funktionen Ihres Geräts</h3>
-<ul><li>Kamera: nur zum Scannen von Barcodes und QR-Codes. Es werden keine Bilder gespeichert oder übertragen.</li><li>Mitteilungen: nur, wenn Sie die tägliche Erinnerung einschalten. Die Erinnerungen werden lokal auf dem Gerät erzeugt.</li><li>Dateien: Import, Export und Sicherungen greifen nur auf Dateien zu, die Sie selbst auswählen oder speichern.</li></ul>
-<h3>6. Weitergabe und Übermittlung</h3>
-<p>Die App gibt keine Daten an Dritte weiter und sendet keine Daten an Server des Anbieters. Es gibt keine automatisierten Entscheidungen und kein Profiling.</p>
-<p>iCloud-Synchronisierung (optional): Nur wenn Sie sie in den Einstellungen einschalten, überträgt Ihr Gerät Lager, Unterlager, Artikel, Chargen, Verbrauchsbuchungen und das Änderungsprotokoll (einschließlich eines etwaigen Benutzer- und Gerätenamens) sowie Ihre Einstellungen, die Daten Ihres Unternehmens (Name und Anschrift), das PDF-Logo, den Dokumenthintergrund und das Berichtsarchiv (die erzeugten PDF-Berichte) an Apple. Die Daten werden im privaten Bereich Ihres iCloud-Kontos (CloudKit) gespeichert und auf Ihre anderen Geräte mit derselben Apple-ID übertragen. Der Anbieter hat darauf keinen Zugriff. Apple verarbeitet die Daten nach seinen eigenen Bedingungen und Datenschutzhinweisen für iCloud und kann sie dabei auch außerhalb der EU verarbeiten. Nicht synchronisiert werden Sicherungen, der gewählte Sicherungsordner und gerätebezogene Angaben (z. B. der Gerätename und Ihre Bestätigung der Datenschutzerklärung). Sie entscheiden selbst, ob Sie die Funktion nutzen, und können sie jederzeit ausschalten.</p>
-<h3>7. Speicherdauer und Löschung</h3>
-<p>Die Daten bleiben auf Ihrem Gerät, bis Sie sie löschen. Die App bietet dafür: das Löschen einzelner Artikel, Chargen, Lager und Unterlager; eine einstellbare automatische Löschung alter Verbrauchsdaten und Protokolleinträge; das Löschen des Änderungsprotokolls und des Berichtsarchivs; sowie „Alle Daten dauerhaft löschen“ (Mac: Einstellungen › Datenschutz; iPhone/iPad: Einstellungen › Datenschutz &amp; Aufbewahrung), das auch Sicherungen im App-Bereich, Firmendaten und Einstellungen entfernt (nicht jedoch Sicherungen in einem selbst gewählten Sicherungsordner).</p>
-<p>Mit eingeschalteter iCloud-Synchronisierung werden Löschungen auf alle Geräte mit derselben Apple-ID übertragen, auch „Alle Daten dauerhaft löschen“. Schalten Sie die Synchronisierung aus, bleiben bereits in iCloud gespeicherte Daten dort erhalten; Sie können sie in den iCloud-Einstellungen Ihres Geräts unter „Speicher verwalten“ löschen.</p>
-<p>Beim Deinstallieren der App werden die App-Daten in der Regel vom Gerät entfernt. Unter macOS können Dateien im Benutzerordner zurückbleiben; nutzen Sie dort vorher „Alle Daten dauerhaft löschen“.</p>
-<p>Dateien, die Sie aus der App exportieren oder weitergeben (CSV, PDF, Sicherungen), liegen außerhalb der App und müssen von Ihnen selbst gelöscht werden.</p>
-<h3>8. Datensicherheit</h3>
-<p>Die App speichert Daten im geschützten App-Bereich Ihres Geräts. Der Schutz hängt wesentlich von Ihrem Gerät ab: Gerätesperre, Passcode bzw. Anmeldepasswort und Festplattenverschlüsselung (FileVault bzw. iOS-Datenschutz). Die App hat keine eigene Anmeldung; wer Zugriff auf das entsperrte Gerät hat, kann die Daten einsehen.</p>
-<p>Mit eingeschalteter iCloud-Synchronisierung werden die Daten über Apples Dienste übertragen und in Ihrem iCloud-Konto gespeichert. Der Schutz hängt dann auch von der Sicherheit Ihrer Apple-ID ab (starkes Passwort, Zwei-Faktor-Authentifizierung).</p>
-<p>Sicherungen, die Sie mit Passwort speichern, werden mit AES-256-GCM verschlüsselt (Schlüsselableitung mit PBKDF2-HMAC-SHA256). Das Passwort wird nicht gespeichert und kann vom Anbieter nicht wiederhergestellt werden. Automatische Tages-Sicherungen werden unverschlüsselt im App-Bereich abgelegt und sind nur durch die Geräteverschlüsselung geschützt; Sie können sie im Dialog „Datensicherung“ abschalten. Wählen Sie dort zusätzlich einen Sicherungsordner außerhalb der App, werden die Tages-Sicherungen auch dort abgelegt und bleiben nach dem Löschen der App erhalten; sie lassen sich auf Wunsch verschlüsseln. Das dafür gewählte Passwort wird im Schlüsselbund Ihres Geräts gespeichert. Dateien im Sicherungsordner müssen Sie bei Bedarf selbst löschen.</p>
-<h3>9. Apple und Ihr Gerät</h3>
-<p>Beim Bezug der App und bei In-App-Käufen (Vollversion, Trinkgeld) verarbeitet Apple Daten (z. B. Apple-ID und Zahlungsdaten) als eigener Verantwortlicher; darauf hat der Anbieter keinen Einfluss. Der Anbieter erhält keine Zahlungsdaten und keine Angaben zu Ihrer Person. Ob die Vollversion gekauft wurde, prüft die App über Apples App Store auf Ihrem Gerät mit Ihrer Apple-ID; dabei werden keine Daten an den Anbieter übertragen. Zum Anzeigen des Preises und für Käufe verbindet sich die App mit dem App Store. Der Anbieter sieht von Apple nur zusammengefasste Verkaufs- und Downloadzahlen. Erlauben Sie in den Geräteeinstellungen das Teilen von Analyse- und Absturzdaten mit App-Entwicklern, kann der Anbieter über Apple technische Absturz- und Nutzungsstatistiken erhalten.</p>
-<p>Nutzen Sie iCloud-Backup oder Time Machine, kann der App-Datenordner Ihres Geräts darin mitgesichert werden. Das liegt in Ihrer Verantwortung.</p>
-<h3>10. Kontakt zum Anbieter</h3>
-<p>Wenn Sie dem Anbieter schreiben, verarbeitet er Ihre Angaben (z. B. E-Mail-Adresse und Inhalt der Nachricht) zur Bearbeitung Ihrer Anfrage auf Grundlage von Art. 6 Abs. 1 lit. b oder lit. f DSGVO und löscht sie, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Bitte senden Sie keine Daten aus der App, die für die Bearbeitung nicht nötig sind.</p>
-<h3>11. Ihre Rechte</h3>
-<p>Sie haben nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Sie können sich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
-<p>Für Daten in der App gilt: Der Anbieter hat darauf keinen Zugriff. Wenden Sie sich an den Betreiber (Verantwortlichen) der App-Daten, z. B. Ihren Arbeitgeber. Die App unterstützt dort Auskunft und Datenübertragbarkeit (Export als CSV, PDF oder Sicherung) und Löschung (siehe Abschnitt 7).</p>
-<h3>12. Hinweise für Betreiber (Verantwortliche)</h3>
-<p>Wenn Sie die App in einer Einrichtung oder einem Unternehmen einsetzen, sind Sie Verantwortlicher. Bitte beachten Sie insbesondere:</p>
-<ul><li>Führen Sie, soweit erforderlich, ein Verzeichnis von Verarbeitungstätigkeiten (Art. 30 DSGVO).</li><li>Informieren Sie Beschäftigte darüber, dass das Änderungsprotokoll Benutzer- und gegebenenfalls Gerätenamen enthält (Art. 13 DSGVO; für Beschäftigtendaten außerdem § 26 BDSG).</li><li>Schützen Sie Geräte (Gerätesperre, Festplattenverschlüsselung, aktuelle Systemupdates) und regeln Sie den Zugriff auf Sicherungen und Exporte (technische und organisatorische Maßnahmen, Art. 32 DSGVO).</li><li>Legen Sie Aufbewahrungs- und Löschfristen fest und setzen Sie sie in den Einstellungen um. Beachten Sie dabei gesetzliche Dokumentations- und Aufbewahrungspflichten.</li><li>Prüfen Sie vor dem Einschalten der iCloud-Synchronisierung, ob der Einsatz von iCloud in Ihrer Einrichtung zulässig ist (interne Vorgaben, Verträge mit Apple, Übermittlung in Drittländer; Art. 28 und 44 ff. DSGVO), und informieren Sie Beschäftigte.</li><li>Erfassen Sie keine Patientendaten in der App.</li></ul>
-<h3>13. Änderungen dieser Erklärung</h3>
-<p>Wir passen diese Erklärung an, wenn sich die App oder die Rechtslage ändert, z. B. wenn neue Funktionen hinzukommen. Die aktuelle Fassung finden Sie in der App unter Einstellungen (Mac: Tab „Datenschutz“; iPhone/iPad: Datenschutz &amp; Aufbewahrung).</p>
-<p>Stand: 20. Dezember 2026</p>
-<h3>Diese Webseite (Hosting)</h3>
-<p>Diese Webseite wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite und Browserangaben, um die Seite auszuliefern und sie vor Missbrauch zu schützen. Der Anbieter dieser Webseite erhält diese Daten nicht und hat darauf keinen Einfluss.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Interesse an einem sicheren und stabilen Betrieb der Webseite). Eine Übermittlung in die USA stützt sich auf die von GitHub genannten Garantien, insbesondere EU-Standardvertragsklauseln bzw. das EU-US Data Privacy Framework, soweit anwendbar.</p><p>Diese Webseite setzt keine Cookies, verwendet keine Analyse- oder Trackingdienste und bindet keine externen Inhalte ein. Ihre Sprachauswahl wird nicht gespeichert.</p></section>
-<section id="impressum" data-app="lager" data-sec="imp"><h2>Impressum</h2>
-<h3>Angaben gemäß § 5 DDG</h3>
-<p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland</p>
-<p>Kontakt: support.lager@icloud.com</p>
-<h3>Kein Medizinprodukt, Haftung</h3>
-<p>Trebako ist eine reine Software zur Bestandsverwaltung und kein Medizinprodukt im Sinne der Verordnung (EU) 2017/745. Sie dient nicht der Erkennung, Verhütung, Überwachung, Behandlung oder Linderung von Krankheiten und trifft keine medizinischen Aussagen.</p>
-<p>Die Nutzung erfolgt auf eigene Verantwortung. Der Anbieter haftet nicht für Schäden aus fehlerhaften, unvollständigen oder verlorenen Daten, aus abgelaufener oder unbrauchbarer Ware oder aus der Nutzung der App, soweit gesetzlich zulässig. Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit, für die Verletzung von Leben, Körper und Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.</p>
-</section>
-<section id="fin-datenschutz" data-sec="dat" data-app="fin"><h2>Datenschutzerklärung für Trebako Finance</h2><p>Stand: 18. Dezember 2026</p><p>Diese Erklärung informiert Sie nach Art. 13 und 14 der Datenschutz-Grundverordnung (DSGVO) darüber, welche Daten Trebako Finance verarbeitet und wie Sie damit umgehen können.</p><h3>1. Kurzfassung</h3><ul><li>Ihre Buchhaltungsdaten werden auf Ihrem Gerät gespeichert. Mit der Vollversion und bei iCloud angemeldetem Gerät gleicht Apple sie automatisch über Ihre Geräte mit derselben Apple-ID ab (CloudKit, privater Bereich Ihres Kontos).</li><li>Der Anbieter erhält keine Ihrer Daten, betreibt keinen eigenen Server für die App und hat keinen Zugriff auf Ihre iCloud-Daten.</li><li>Die Vollversion wird als einmaliger In-App-Kauf angeboten. Der Kauf wird ausschließlich von Apple abgewickelt; der Anbieter erhält keine Zahlungsdaten, sondern nur von Apple die Information, ob der Kauf besteht.</li><li>Die App enthält keine Werbung, kein Tracking, keine Analyse- und keine Drittanbieter-Software zur Datenerhebung.</li><li>Die App übermittelt nichts an Finanzämter, Banken, DATEV oder andere Stellen. Exporte und Weitergaben lösen ausschließlich Sie selbst aus.</li></ul><h3>2. Anbieter</h3><p>Jonas Guhlemann, Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland. E-Mail: support.lager@icloud.com</p><h3>3. Wer ist verantwortlich?</h3><p>Für die Daten, die Sie in der App erfassen (insbesondere Daten Ihrer Kunden, Lieferanten und Geschäftspartner), sind Sie selbst Verantwortlicher im Sinne des Art. 4 Nr. 7 DSGVO. Der Anbieter verarbeitet diese Daten nicht für eigene Zwecke und hat keinen Zugriff darauf; er ist insoweit weder Verantwortlicher noch Auftragsverarbeiter.</p><p>Für die Bereitstellung der App, für Anfragen an den Anbieter und für Ihre Rechte als Nutzer ist der Anbieter Ansprechpartner (Kontakt siehe Abschnitt 11).</p><h3>4. Welche Daten werden verarbeitet?</h3><p>Alle Angaben entstehen durch Ihre eigene Eingabe oder Ihren eigenen Import. Je nach Nutzung sind das:</p><ul><li>Unternehmensdaten: Name, Anschrift, Kontaktdaten, Steuernummer, USt-IdNr., Bankverbindung (IBAN, BIC), Logo, Einstellungen zur Buchführung und Umsatzsteuer.</li><li>Kunden und Geschäftspartner: Name, Anschrift, E-Mail, Telefon, USt-IdNr., Leitweg-ID und Notizen.</li><li>Rechnungen, Angebote, Auftragsbestätigungen, Lieferscheine und Gutschriften mit Positionen, Beträgen, Zahlungen und Mahnstufen.</li><li>Buchungen, wiederkehrende Buchungen, Konten, Anlagegüter und Abschreibungen, Fahrtenbuch, Projekte und Zeiterfassung.</li><li>Belege als Foto oder PDF (aus der Fotomediathek, aus Dateien oder mit der Kamera).</li><li>Änderungsprotokoll (Nachvollziehbarkeit nach GoBD), Sicherungen und erzeugte Exporte (PDF, XML, CSV, DATEV).</li><li>App-Einstellungen (z. B. Sprache, App-Sperre, Erinnerungen, Bestätigung dieser Erklärung).</li></ul><p>Die App ist nicht für besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO (z. B. Gesundheits- oder Religionsdaten) bestimmt. Bitte tragen Sie solche Daten nicht ein, auch nicht in Freitextfelder.</p><h3>5. Zwecke und Rechtsgrundlagen</h3><p>Die Verarbeitung in der App dient der Buchführung, Rechnungsstellung und Auswertung Ihres Unternehmens. Rechtsgrundlage ist für Sie in der Regel Art. 6 Abs. 1 lit. b (Vertragsdurchführung), lit. c (rechtliche Pflichten, z. B. nach AO, HGB und UStG) und lit. f DSGVO (berechtigtes Interesse an einer ordnungsgemäßen Geschäftsführung).</p><p>Soweit der Anbieter selbst Daten verarbeitet (z. B. bei einer E-Mail an den Support), ist Rechtsgrundlage Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO.</p><h3>6. Gerätefunktionen</h3><ul><li>Fotos und Dateien: Die App greift nur auf Fotos oder Dateien zu, die Sie selbst auswählen.</li><li>Kamera: Nur zum Fotografieren von Belegen, wenn Sie das auslösen.</li><li>Face ID / Touch ID / Gerätecode: Optionale App-Sperre. Die Prüfung erfolgt durch das Betriebssystem; die App erhält keine biometrischen Daten.</li><li>Mitteilungen: Optionale lokale Erinnerungen an Fälligkeiten. Sie werden auf dem Gerät erzeugt und nicht über Server des Anbieters verschickt.</li><li>Widget: Zeigt Kennzahlen aus einem lokalen, geteilten Speicher der App (App Group). Bei aktiver App-Sperre wird dieser Speicher nicht befüllt.</li><li>Siri und Kurzbefehle: Eingaben verarbeitet das Betriebssystem nach den Bedingungen von Apple.</li><li>E-Mail und Teilen: Nur wenn Sie Dokumente selbst versenden oder teilen; dabei gelten die Bedingungen der von Ihnen gewählten Apps.</li></ul><h3>7. iCloud und Weitergabe</h3><p>iCloud-Abgleich (nur in der Vollversion, nicht in der kostenlosen Testversion): Ist Ihr Gerät bei iCloud angemeldet, überträgt die App ihre Daten (einschließlich Belegen, Logo und Änderungsprotokoll) automatisch in den privaten Bereich Ihres iCloud-Kontos (CloudKit) und auf Ihre anderen Geräte mit derselben Apple-ID. Der Anbieter hat darauf keinen Zugriff. Apple verarbeitet die Daten nach eigenen Bedingungen und Datenschutzhinweisen und kann sie auch außerhalb der EU verarbeiten. Ohne iCloud-Anmeldung bleiben die Daten lokal auf dem Gerät.</p><p>Weitergabe durch Sie: Wenn Sie Exporte, Rechnungen, Belege oder Sicherungen an Dritte geben (z. B. Kunden, Steuerberatung, DATEV), sind Sie für die Rechtmäßigkeit verantwortlich. Dies kann den Abschluss eines Vertrags zur Auftragsverarbeitung nach Art. 28 DSGVO oder eine Information Ihrer Kunden erfordern.</p><p>Darüber hinaus gibt der Anbieter keine Daten an Dritte weiter.</p><h3>8. Speicherdauer, Aufbewahrungspflichten und Löschung</h3><p>Die Daten bleiben gespeichert, bis Sie sie löschen oder die App deinstallieren. Beachten Sie: Wird die App gelöscht, bleiben Daten in iCloud ggf. erhalten; wird ein Datensatz auf einem Gerät gelöscht, wird dies über iCloud auf Ihre anderen Geräte übertragen.</p><p>Für Buchführungsunterlagen gelten gesetzliche Aufbewahrungspflichten, insbesondere nach § 147 AO, § 257 HGB und § 14b UStG. Nach dem derzeitigen Stand betragen sie je nach Unterlage in der Regel sechs, acht oder zehn Jahre (Bitte prüfen Sie die für Sie geltenden Fristen aktuell selbst). Solange diese Pflichten bestehen, ist eine Löschung nach Art. 17 Abs. 3 lit. b DSGVO ausgeschlossen bzw. eingeschränkt.</p><p>Die Funktion „Alle Daten löschen“ entfernt alle Daten unwiderruflich, auch festgeschriebene Zeiträume und das Änderungsprotokoll, auf allen Geräten mit derselben Apple-ID. Sie sind dafür verantwortlich, dass Sie vorher Ihre Aufbewahrungspflichten erfüllt haben (z. B. durch eine Sicherung oder einen Export).</p><h3>9. Datensicherheit</h3><p>Die Daten werden durch die Schutzmechanismen Ihres Geräts und von iCloud geschützt. Sie sollten Gerätecode und App-Sperre aktivieren. Sicherungsdateien der App können mit einem Passwort verschlüsselt werden (AES-256-GCM); bewahren Sie Passwort und Sicherung getrennt und sicher auf. Unverschlüsselte Sicherungen und Exporte enthalten Ihre Daten im Klartext.</p><p>Eine absolute Sicherheit kann nicht garantiert werden. Erstellen Sie regelmäßig Sicherungen.</p><h3>10. Ihre Rechte</h3><p>Soweit der Anbieter personenbezogene Daten von Ihnen verarbeitet, haben Sie das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Erteilte Einwilligungen können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Ihnen steht außerdem ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde zu.</p><p>Die in der App gespeicherten Daten können Sie jederzeit selbst einsehen, ändern, exportieren und löschen.</p><p>Widerruf der Bestätigung: In den Einstellungen unter „Datenschutz“ können Sie Ihre Bestätigung dieser Hinweise zurücknehmen. Die App ist dann bis zu einer erneuten Bestätigung nicht nutzbar; Ihre Daten bleiben erhalten.</p><h3>11. Kontakt</h3><p>Für Fragen zum Datenschutz erreichen Sie den Anbieter unter support.lager@icloud.com.</p><h3>12. Hinweise für Sie als Unternehmer</h3><p>Als Verantwortlicher treffen Sie ggf. eigene Pflichten, zum Beispiel: Verzeichnis der Verarbeitungstätigkeiten (Art. 30 DSGVO), Informationspflichten gegenüber Kunden und Lieferanten (Art. 13/14 DSGVO), Verträge zur Auftragsverarbeitung bei Weitergabe an Dienstleister (Art. 28 DSGVO), Verfahrensdokumentation nach GoBD, Aufbewahrung nach AO, HGB und UStG sowie die Pflichten zur elektronischen Rechnung. Die App unterstützt Sie dabei, ersetzt aber keine Rechts- oder Steuerberatung.</p><h3>13. Änderungen</h3><p>Diese Erklärung kann angepasst werden, etwa bei neuen Funktionen oder geänderter Rechtslage. Bei wesentlichen Änderungen erscheint der Hinweis vor der Nutzung erneut.</p><h3>Diese Webseite (Hosting)</h3>
-<p>Diese Webseite wird über GitHub Pages bereitgestellt (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite und Browserangaben, um die Seite auszuliefern und sie vor Missbrauch zu schützen. Der Anbieter dieser Webseite erhält diese Daten nicht und hat darauf keinen Einfluss.</p><p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Interesse an einem sicheren und stabilen Betrieb der Webseite). Eine Übermittlung in die USA stützt sich auf die von GitHub genannten Garantien, insbesondere EU-Standardvertragsklauseln bzw. das EU-US Data Privacy Framework, soweit anwendbar.</p><p>Diese Webseite setzt keine Cookies, verwendet keine Analyse- oder Trackingdienste und bindet keine externen Inhalte ein. Ihre Sprachauswahl wird nicht gespeichert.</p></section>
-<section id="fin-impressum" data-sec="imp" data-app="fin"><h2>Impressum</h2><h3>Impressum (Angaben nach § 5 DDG)</h3><p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland<br>E-Mail: support.lager@icloud.com</p><h3>Hinweis</h3><p>Trebako Finance ist eine Software zur Unterstützung von Buchführung und Rechnungsstellung. Sie bietet keine Steuerberatung, Rechtsberatung oder Buchführungsleistung im Sinne des Steuerberatungsgesetzes.</p><h3>Keine Steuer- oder Rechtsberatung</h3><p>Die App ersetzt weder Steuer- noch Rechtsberatung. Berechnungen und Auswertungen (z. B. Umsatzsteuer-Voranmeldung, Einnahmenüberschussrechnung, Abschreibungen, Steuerschätzung) sind Arbeitshilfen und Näherungen. Sie sind vor jeder Verwendung selbst oder mit Ihrer Steuerberatung zu prüfen.</p><h3>Keine Übermittlung an Behörden</h3><p>Die App überträgt keine Daten an das Finanzamt (z. B. über ELSTER). Fristen, Abgaben und Meldungen liegen in Ihrer Verantwortung.</p><h3>E-Rechnung und DATEV</h3><p>Erzeugte E-Rechnungsdateien (z. B. XRechnung, ZUGFeRD) wurden nicht mit dem offiziellen Validator geprüft; bitte prüfen Sie diese vor dem Versand. Die Zuordnung zu DATEV-Konten ist eine Näherung und muss mit Ihrer Steuerberatung abgestimmt werden.</p><h3>Haftung</h3><p>Die Nutzung erfolgt auf eigene Verantwortung. Der Anbieter haftet, soweit gesetzlich zulässig, nicht für Schäden aus fehlerhaften, unvollständigen oder verlorenen Daten, aus Rechenfehlern, versäumten Fristen oder aus der Nutzung der App. Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit, für die Verletzung von Leben, Körper und Gesundheit sowie nach zwingenden gesetzlichen Vorschriften.</p><h3>Marken</h3><p>Apple, iCloud, Face ID, Touch ID, Siri und iPhone sind Marken der Apple Inc. DATEV ist eine Marke der DATEV eG. Die Namen werden nur zur Beschreibung der Kompatibilität genannt. Es besteht keine Verbindung zu den Markeninhabern.</p></section>
+<div class="wrap hero">
+<div class="frame"><picture>
+<source srcset="assets/logo-dunkel.svg" media="(prefers-color-scheme: dark)">
+<img src="assets/logo-hell.svg" width="1600" height="600" alt="Guhlemann Systems – Logo mit Höhenlinien des Donautals">
+</picture></div>
+<h1 class="sr">Guhlemann Systems</h1>
+<div class="lead">
+<p data-t="lead">Software für iPhone, iPad und Mac. Übersichtlich, lokal und ohne Tracking.</p>
+<div class="cta">
+<a class="btn p" href="https://apps.apple.com/de/app/trebako/id6837803344" data-t="cta1">Trebako im App Store</a>
+<a class="btn" href="#apps" data-t="cta2">Alle Apps ansehen</a>
+</div></div>
 </div>
-<div class="lang" lang="en" data-lang="en" style="display:none">
-<section id="privacy" data-app="lager" data-sec="dat"><h2>Privacy notice</h2>
-<h3>1. Summary</h3>
-<p>By default, Trebako stores all data exclusively on your device. Only if you yourself switch on iCloud sync (optional, off by default) is your data synchronised between your devices via Apple’s iCloud. The app provider does not collect, receive or store any personal data and has no access to your iCloud data.</p>
-<p>The app requires no user account and contains no advertising, no tracking, no analytics tools and no third-party software. Without iCloud sync and without purchases (full version, tip), the app does not connect to the internet.</p>
-<h3>2. App provider</h3>
-<p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland<br>Email: support.lager@icloud.com</p>
-<h3>3. Who is responsible for the data in the app?</h3>
-<p>Whoever uses the app (for example a practice, an institution or a company) decides which data to enter and is the controller of that data within the meaning of Art. 4(7) GDPR. The provider has no access to this data and is neither controller nor processor of it.</p>
-<h3>4. Which data does the app process?</h3>
-<ul><li>Inventory data: storages, sub-storages, items, item numbers, batch numbers, expiry dates, quantities, target stock and consumption records. This data normally does not relate to a person.</li><li>Company details (optional): name and address. They appear in the PDF report.</li><li>Change log: for every change the app stores the time and the kind of change. If you enter a user name in the settings, it is recorded as well. The device name is only stored if you switch this on in the settings (off by default). User and device names may relate to a person.</li><li>Report archive: copies of the PDF reports created, with document ID and checksum.</li><li>Backups: copies of all data as a file, optionally encrypted with a password.</li><li>App settings, such as language and appearance.</li></ul>
-<p>Please do not enter patient data or other sensitive personal data into the app, not even in free-text fields such as “Note” or “Action / remark”. The app is not intended for this.</p>
-<h3>5. Access to device features</h3>
-<ul><li>Camera: only for scanning barcodes and QR codes. No images are stored or transmitted.</li><li>Notifications: only if you switch on the daily reminder. Reminders are created locally on the device.</li><li>Files: import, export and backups only access files that you choose or save yourself.</li></ul>
-<h3>6. Disclosure and transfer</h3>
-<p>The app does not pass data on to third parties and does not send data to any server of the provider. There are no automated decisions and no profiling.</p>
-<p>iCloud sync (optional): Only if you switch it on in the settings does your device transfer storages, sub-storages, items, batches, consumption records and the change log (including any user and device name), as well as your settings, your company details (name and address), the PDF logo, the document background and the report archive (the PDF reports created) to Apple. The data is stored in the private area of your iCloud account (CloudKit) and transferred to your other devices with the same Apple ID. The provider has no access to it. Apple processes the data under its own terms and privacy notices for iCloud and may also process it outside the EU. Backups, the selected backup folder and device-specific details (e.g. the device name and your confirmation of the privacy policy) are not synchronised. You decide whether to use the feature and can switch it off at any time.</p>
-<h3>7. Storage period and deletion</h3>
-<p>The data stays on your device until you delete it. The app offers: deleting individual items, batches, storages and sub-storages; adjustable automatic deletion of old consumption data and log entries; deleting the change log and the report archive; and “Delete all data permanently” (Mac: Settings › Privacy; iPhone/iPad: Settings › Privacy &amp; Retention), which also removes backups in the app area, company details and settings (but not backups in a backup folder you chose yourself).</p>
-<p>With iCloud sync switched on, deletions are transferred to all devices with the same Apple ID, including “Delete all data permanently”. If you switch sync off, data already stored in iCloud remains there; you can delete it in your device’s iCloud settings under “Manage Storage”.</p>
-<p>When you uninstall the app, its data is normally removed from the device. On macOS, files may remain in your user folder; use “Delete all data permanently” first.</p>
-<p>Files that you export or share from the app (CSV, PDF, backups) are outside the app and must be deleted by you.</p>
-<h3>8. Data security</h3>
-<p>The app stores data in the protected app area of your device. Protection depends largely on your device: device lock, passcode or login password and disk encryption (FileVault or iOS data protection). The app has no login of its own; anyone with access to the unlocked device can view the data.</p>
-<p>With iCloud sync switched on, data is transferred via Apple’s services and stored in your iCloud account. Protection then also depends on the security of your Apple ID (strong password, two-factor authentication).</p>
-<p>Backups that you save with a password are encrypted with AES-256-GCM (key derivation with PBKDF2-HMAC-SHA256). The password is not stored and cannot be recovered by the provider. Automatic daily backups are stored unencrypted in the app area and are protected only by device encryption; you can switch them off in the “Backup” dialog. If you additionally choose a backup folder outside the app there, the daily backups are also stored in that folder and survive deleting the app; they can optionally be encrypted. The password chosen for this is stored in your device’s keychain. You must delete files in the backup folder yourself if needed.</p>
-<h3>9. Apple and your device</h3>
-<p>When you obtain the app and when you make in-app purchases (full version, tip), Apple processes data (for example Apple ID and payment data) as an independent controller; the provider has no influence on this. The provider receives no payment data and no personal details about you. The app checks whether the full version has been purchased through Apple’s App Store on your device using your Apple ID; no data is transmitted to the provider in the process. To show the price and to process purchases, the app connects to the App Store. From Apple, the provider only sees aggregated sales and download figures. If you allow sharing of analytics and crash data with app developers in your device settings, the provider may receive technical crash and usage statistics through Apple.</p>
-<p>If you use iCloud Backup or Time Machine, the app’s data folder on your device may be included in those backups. This is your responsibility.</p>
-<h3>10. Contacting the provider</h3>
-<p>If you write to the provider, your details (for example email address and message content) are processed to handle your request on the basis of Art. 6(1)(b) or (f) GDPR and deleted once the request is resolved and no statutory retention duties apply. Please do not send data from the app that is not needed to handle your request.</p>
-<h3>11. Your rights</h3>
-<p>Under the GDPR you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18), data portability (Art. 20) and objection (Art. 21). You may lodge a complaint with a data protection supervisory authority.</p>
-<p>For data in the app: the provider has no access to it. Please contact the operator (controller) of the app data, for example your employer. The app supports access and portability (export as CSV, PDF or backup) and erasure (see section 7).</p>
-<h3>12. Notes for operators (controllers)</h3>
-<p>If you use the app in an institution or company, you are the controller. Please note in particular:</p>
-<ul><li>Keep a record of processing activities where required (Art. 30 GDPR).</li><li>Inform employees that the change log contains user names and, where enabled, device names (Art. 13 GDPR; for employee data also national employment-data rules, in Germany § 26 BDSG).</li><li>Protect devices (device lock, disk encryption, current system updates) and control access to backups and exports (technical and organisational measures, Art. 32 GDPR).</li><li>Define retention and deletion periods and apply them in the settings, taking statutory documentation and retention duties into account.</li><li>Before switching on iCloud sync, check whether using iCloud is permitted in your institution (internal rules, contracts with Apple, transfers to third countries; Art. 28 and 44 et seq. GDPR) and inform employees.</li><li>Do not record patient data in the app.</li></ul>
-<h3>13. Changes to this notice</h3>
-<p>We will update this notice if the app or the legal situation changes, for example if new features are added. The current version is available in the app under Settings (Mac: “Privacy” tab; iPhone/iPad: Privacy &amp; Retention).</p>
-<p>Last updated: 20 December 2026</p>
-<h3>This website (hosting)</h3>
-<p>This website is provided through GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you open it, GitHub processes technically necessary data, in particular your IP address, date and time, the page requested and browser information, in order to deliver the page and protect it against misuse. The provider of this website does not receive this data and has no influence over it.</p><p>The legal basis is Art. 6(1)(f) GDPR (interest in a secure and stable operation of the website). Any transfer to the USA relies on the safeguards named by GitHub, in particular EU standard contractual clauses or the EU-US Data Privacy Framework, where applicable.</p><p>This website sets no cookies, uses no analytics or tracking services and embeds no external content. Your language choice is not stored.</p></section>
-<section id="legal-notice" data-app="lager" data-sec="imp"><h2>Legal notice (Impressum)</h2>
-<h3>Information pursuant to § 5 DDG (Germany)</h3>
-<p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland</p>
-<p>Contact: support.lager@icloud.com</p>
-<h3>Not a medical device, liability</h3>
-<p>Trebako is pure stock management software and not a medical device within the meaning of Regulation (EU) 2017/745. It is not intended for the detection, prevention, monitoring, treatment or alleviation of disease and makes no medical statements.</p>
-<p>You use the app at your own responsibility. To the extent permitted by law, the provider is not liable for damage resulting from incorrect, incomplete or lost data, from expired or unusable goods, or from use of the app. Liability for intent and gross negligence, for injury to life, body and health, and under mandatory statutory provisions remains unaffected.</p>
-</section>
-<section id="fin-privacy" data-sec="dat" data-app="fin"><h2>Privacy notice for Trebako Finance</h2><p>Last updated: 18 December 2026</p><p>This notice informs you under Articles 13 and 14 of the General Data Protection Regulation (GDPR) about the data Trebako Finance processes and how you can control it.</p><h3>1. Summary</h3><ul><li>Your accounting data is stored on your device. With the full version and a device signed in to iCloud, Apple syncs it automatically across your devices with the same Apple ID (CloudKit, private area of your account).</li><li>The provider receives none of your data, operates no server for the app and has no access to your iCloud data.</li><li>The full version is offered as a one-time in-app purchase. The purchase is handled exclusively by Apple; the provider receives no payment data, only Apple’s confirmation that the purchase exists.</li><li>The app contains no advertising, no tracking, no analytics and no third-party data collection software.</li><li>The app transmits nothing to tax authorities, banks, DATEV or any other body. Exports and disclosures are triggered only by you.</li></ul><h3>2. Provider</h3><p>Jonas Guhlemann, Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland. Email: support.lager@icloud.com</p><h3>3. Who is responsible?</h3><p>For the data you enter in the app (in particular data of your customers, suppliers and business partners) you are the controller within the meaning of Art. 4(7) GDPR. The provider does not process this data for its own purposes and has no access to it; in this respect the provider is neither controller nor processor.</p><p>The provider is the contact for the supply of the app, for enquiries to the provider and for your rights as a user (see section 11).</p><h3>4. What data is processed?</h3><p>All data originates from your own input or import. Depending on your use this includes:</p><ul><li>Business data: name, address, contact details, tax number, VAT ID, bank details (IBAN, BIC), logo, bookkeeping and VAT settings.</li><li>Customers and business partners: name, address, email, phone, VAT ID, buyer reference (Leitweg-ID) and notes.</li><li>Invoices, quotes, order confirmations, delivery notes and credit notes with items, amounts, payments and reminder levels.</li><li>Bookings, recurring bookings, accounts, fixed assets and depreciation, mileage log, projects and time tracking.</li><li>Receipts as photo or PDF (from the photo library, from files or taken with the camera).</li><li>Change log (traceability under GoBD), backups and generated exports (PDF, XML, CSV, DATEV).</li><li>App settings (e.g. language, app lock, reminders, your confirmation of this notice).</li></ul><p>The app is not intended for special categories of personal data under Art. 9 GDPR (e.g. health or religious data). Please do not enter such data, not even in free-text fields.</p><h3>5. Purposes and legal bases</h3><p>Processing in the app serves the bookkeeping, invoicing and analysis of your business. For you, the legal basis is generally Art. 6(1)(b) (performance of a contract), (c) (legal obligations, e.g. under the German AO, HGB and UStG) and (f) GDPR (legitimate interest in proper business management).</p><p>Where the provider itself processes data (e.g. an email to support), the legal basis is Art. 6(1)(b) or (f) GDPR.</p><h3>6. Device features</h3><ul><li>Photos and files: The app only accesses photos or files you select yourself.</li><li>Camera: Only to photograph receipts when you trigger it.</li><li>Face ID / Touch ID / device passcode: Optional app lock. The check is performed by the operating system; the app receives no biometric data.</li><li>Notifications: Optional local reminders about due dates. They are created on the device and are not sent through servers of the provider.</li><li>Widget: Shows key figures from a local shared storage of the app (App Group). With the app lock enabled this storage is not filled.</li><li>Siri and Shortcuts: Inputs are processed by the operating system under Apple&#x27;s terms.</li><li>Email and sharing: Only when you send or share documents yourself; the terms of the apps you choose apply.</li></ul><h3>7. iCloud and disclosure</h3><p>iCloud sync (full version only, not in the free trial version): If your device is signed in to iCloud, the app automatically transfers its data (including receipts, logo and change log) to the private area of your iCloud account (CloudKit) and to your other devices with the same Apple ID. The provider has no access to it. Apple processes the data under its own terms and privacy notices and may also process it outside the EU. Without an iCloud sign-in the data stays local on the device.</p><p>Disclosure by you: If you pass exports, invoices, receipts or backups to third parties (e.g. customers, tax advisers, DATEV), you are responsible for lawfulness. This may require a data processing agreement under Art. 28 GDPR or informing your customers.</p><p>Beyond this, the provider does not pass data on to third parties.</p><h3>8. Retention, statutory retention duties and deletion</h3><p>Data remains stored until you delete it or uninstall the app. Note: if the app is deleted, data may remain in iCloud; if a record is deleted on one device, the deletion is synced to your other devices via iCloud.</p><p>Statutory retention duties apply to accounting records, in particular under § 147 AO, § 257 HGB and § 14b UStG. As things currently stand they are usually six, eight or ten years depending on the document (please check the periods that apply to you). While these duties apply, deletion is excluded or restricted under Art. 17(3)(b) GDPR.</p><p>The function “Delete all data” removes all data irrevocably, including locked periods and the change log, on all devices with the same Apple ID. You are responsible for having met your retention duties beforehand (e.g. by a backup or an export).</p><h3>9. Data security</h3><p>Data is protected by the safeguards of your device and iCloud. You should enable a device passcode and the app lock. Backup files of the app can be encrypted with a password (AES-256-GCM); keep the password and the backup separately and safely. Unencrypted backups and exports contain your data in plain text.</p><p>Absolute security cannot be guaranteed. Create backups regularly.</p><h3>10. Your rights</h3><p>Where the provider processes personal data of yours, you have the right of access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), data portability (Art. 20) and objection (Art. 21 GDPR). You may withdraw any consent at any time with effect for the future. You also have the right to lodge a complaint with a data protection supervisory authority.</p><p>You can view, change, export and delete the data stored in the app at any time.</p><p>Withdrawing your confirmation: In Settings under “Privacy” you can withdraw your confirmation of these notices. The app then cannot be used until you confirm again; your data is kept.</p><h3>11. Contact</h3><p>For data protection questions you can reach the provider at support.lager@icloud.com.</p><h3>12. Notes for you as a business</h3><p>As controller you may have duties of your own, for example: a record of processing activities (Art. 30 GDPR), information duties towards customers and suppliers (Art. 13/14 GDPR), data processing agreements when passing data to service providers (Art. 28 GDPR), GoBD procedural documentation, retention under AO, HGB and UStG and e-invoicing duties. The app supports you but does not replace legal or tax advice.</p><h3>13. Changes</h3><p>This notice may be updated, for example for new features or a change in the law. For material changes the notice appears again before use.</p><h3>This website (hosting)</h3>
-<p>This website is provided through GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you open it, GitHub processes technically necessary data, in particular your IP address, date and time, the page requested and browser information, in order to deliver the page and protect it against misuse. The provider of this website does not receive this data and has no influence over it.</p><p>The legal basis is Art. 6(1)(f) GDPR (interest in a secure and stable operation of the website). Any transfer to the USA relies on the safeguards named by GitHub, in particular EU standard contractual clauses or the EU-US Data Privacy Framework, where applicable.</p><p>This website sets no cookies, uses no analytics or tracking services and embeds no external content. Your language choice is not stored.</p></section>
-<section id="fin-legal-notice" data-sec="imp" data-app="fin"><h2>Legal notice (Impressum)</h2><h3>Legal notice (§ 5 DDG)</h3><p>Jonas Guhlemann<br>Isa-Boxler-Straße 10, 88339 Bad Waldsee, Deutschland<br>Email: support.lager@icloud.com</p><h3>Note</h3><p>Trebako Finance is software that supports bookkeeping and invoicing. It does not provide tax advice, legal advice or bookkeeping services within the meaning of the German Tax Advisory Act.</p><h3>No tax or legal advice</h3><p>The app does not replace tax or legal advice. Calculations and reports (e.g. VAT return, cash-basis profit statement, depreciation, tax estimate) are working aids and approximations. Check them yourself or with your tax adviser before any use.</p><h3>No transmission to authorities</h3><p>The app transmits no data to the tax office (e.g. via ELSTER). Deadlines, payments and filings are your responsibility.</p><h3>E-invoicing and DATEV</h3><p>Generated e-invoice files (e.g. XRechnung, ZUGFeRD) have not been checked with the official validator; please check them before sending. The mapping to DATEV accounts is an approximation and must be agreed with your tax adviser.</p><h3>Liability</h3><p>You use the app at your own responsibility. To the extent permitted by law, the provider is not liable for damage resulting from incorrect, incomplete or lost data, calculation errors, missed deadlines or use of the app. Liability for intent and gross negligence, for injury to life, body and health, and under mandatory statutory provisions remains unaffected.</p><h3>Trademarks</h3><p>Apple, iCloud, Face ID, Touch ID, Siri and iPhone are trademarks of Apple Inc. DATEV is a trademark of DATEV eG. The names are used only to describe compatibility. There is no affiliation with the trademark owners.</p></section>
+
+<div class="wrap"><section id="apps">
+<h2 data-t="apps_h">Unsere Apps</h2>
+<p class="sub" data-t="apps_s">Zwei Apps für den Arbeitsalltag in kleinen Betrieben, Praxen und Einrichtungen. Ohne Benutzerkonto, ohne Werbung.</p>
+<div class="apps">
+
+<article class="card">
+<div class="ah"><img class="tile" src="assets/trebako-icon.png" width="64" height="64" alt="">
+<div><h3>Trebako</h3><p class="st" data-t="a1_st">Lagerbestand &amp; Verfallsdaten</p></div></div>
+<p data-t="a1_p">Verwaltet Bestände, Chargen und Verfallsdaten mit Lagern und Unterlagern. Das Dashboard zeigt auf einen Blick, was bald abläuft oder nachbestellt werden muss.</p>
+<ul class="tags" data-t="a1_tags"><li>Lager &amp; Unterlager</li><li>Chargen &amp; Verfallsdaten</li><li>Nachbestellliste</li><li>Barcode-Scanner</li><li>Inventur mit Scan</li><li>PDF-Berichte</li><li>CSV-Import</li><li>iCloud-Sync (optional)</li></ul>
+<p class="note" data-t="a1_pl">Für iPhone, iPad und Mac.</p>
+<div class="acts">
+<a class="btn p" href="https://apps.apple.com/de/app/trebako/id6837803344" data-t="a1_btn">Im App Store ansehen</a>
+<a class="lnk" href="rechtliches.html#datenschutz" data-t="a_priv">Datenschutz</a>
 </div>
+</article>
+
+<article class="card">
+<!-- Status von Trebako Finance hier anpassen (Badge und Button), sobald die App im App Store ist -->
+<div class="ah"><img class="tile" src="assets/trebako-finance-icon.png" width="64" height="64" alt="">
+<div><h3>Trebako Finance <span class="badge" data-t="soon">Demnächst</span></h3><p class="st" data-t="a2_st">Buchführung &amp; Rechnungen</p></div></div>
+<p data-t="a2_p">Rechnungen, Angebote und Buchungen auf einem Gerät, das Ihnen gehört. Belege als Foto oder PDF, Auswertungen und Exporte für die Steuerberatung.</p>
+<ul class="tags" data-t="a2_tags"><li>Rechnungen &amp; Angebote</li><li>Buchungen &amp; Belege</li><li>E-Rechnung (XRechnung, ZUGFeRD)</li><li>DATEV-Export</li><li>Fahrtenbuch &amp; Zeiterfassung</li><li>App-Sperre mit Face ID</li><li>iCloud-Abgleich</li></ul>
+<p class="note" data-t="a2_pl">Für iPhone, iPad und Mac.</p>
+<div class="acts">
+<a class="lnk" href="rechtliches.html#finance-datenschutz" data-t="a_priv">Datenschutz</a>
+</div>
+</article>
+
+</div></section></div>
+
+<div class="wrap"><section>
+<h2 data-t="v_h">Ihre Daten bleiben bei Ihnen</h2>
+<p class="sub" data-t="v_s">Unsere Apps sind so gebaut, dass wir Ihre Daten gar nicht erst bekommen.</p>
+<div class="three">
+<div><h3 data-t="v1_h">Lokal zuerst</h3><p data-t="v1_p">Alle Daten liegen auf Ihrem Gerät. Der Abgleich über iCloud ist Ihre Entscheidung und läuft über Ihr eigenes Konto.</p></div>
+<div><h3 data-t="v2_h">Kein Tracking</h3><p data-t="v2_p">Keine Werbung, keine Analyse-Werkzeuge, keine Software von Drittanbietern. Kein Benutzerkonto nötig.</p></div>
+<div><h3 data-t="v3_h">Für Apple gebaut</h3><p data-t="v3_p">Native Apps für iPhone, iPad und Mac, entwickelt für aktuelle Betriebssysteme.</p></div>
+</div></section></div>
+
+<div class="wrap"><section id="ueber">
+<div class="about">
+<div>
+<h2 data-t="u_h">Über Guhlemann Systems</h2>
+<p data-t="u_p1">Guhlemann Systems entwickelt und veröffentlicht Software für Apple-Geräte. Entwickler und Anbieter ist Jonas Guhlemann aus Bad Waldsee in Oberschwaben.</p>
+<p data-t="u_p2">Wir bauen Werkzeuge, die eine Aufgabe sauber lösen: Bestände im Blick behalten, Rechnungen schreiben, Daten sicher bei sich halten.</p>
+<p class="note" data-t="u_p3">Die Höhenlinien im Logo zeigen das Donautal bei Sigmaringen.</p>
+</div>
+<div class="contact" id="kontakt">
+<h2 style="font-size:24px" data-t="k_h">Kontakt</h2>
+<p data-t="k_p">Fragen zu den Apps oder Feedback?</p>
+<p><a href="mailto:support.lager@icloud.com">support.lager@icloud.com</a></p>
+<p class="note">Jonas Guhlemann<br>Isa-Boxler-Straße 10<br>88339 Bad Waldsee</p>
+</div>
+</div></section></div>
 </main>
-<footer></footer>
+
+<footer><div class="wrap fr">
+<span>© 2026 Guhlemann Systems</span><span class="sp"></span>
+<a href="rechtliches.html#impressum" data-t="f_imp">Impressum</a>
+<a href="rechtliches.html#datenschutz" data-t="f_priv">Datenschutz</a>
+</div></footer>
+
 <script>
 (function(){
-var TXT={de:{dat:"Datenschutz",imp:"Impressum"},en:{dat:"Privacy",imp:"Legal notice"}};
-var lang="de",sec="dat",app="lager";
-var h=(location.hash||"").replace("#","").toLowerCase();
-if(/^(finance|fin)(-|$)/.test(h)){app="fin";h=h.replace(/^(finance|fin)-?/,"");}
-if(h==="en"||h==="privacy"||h==="legal-notice")lang="en";
-if(h==="impressum"||h==="legal-notice")sec="imp";
-function all(sel){return Array.prototype.slice.call(document.querySelectorAll(sel));}
-function zeige(){
- document.documentElement.lang=lang;
- all(".lang").forEach(function(e){e.style.display=(e.getAttribute("data-lang")===lang)?"block":"none";});
- all(".lang section").forEach(function(e){e.style.display=(e.getAttribute("data-sec")===sec&&e.getAttribute("data-app")===app)?"block":"none";});
- all("#apps button").forEach(function(b){b.className=(b.getAttribute("data-app")===app)?"an":"";});
- all("#sprachen button").forEach(function(b){b.className=(b.getAttribute("data-l")===lang)?"an":"";});
- all("#seiten button").forEach(function(b){var k=b.getAttribute("data-sec");b.textContent=TXT[lang][k];b.className=(k===sec)?"an":"";});
- var an=(app==="fin")?"Trebako Finance":"Trebako";document.getElementById("titel").textContent=an;document.title=an+" – "+TXT[lang][sec];
-}
-document.getElementById("sprachen").onclick=function(e){var l=e.target.getAttribute("data-l");if(l){lang=l;zeige();}};
-document.getElementById("apps").onclick=function(e){var a=e.target.getAttribute("data-app");if(a){app=a;zeige();window.scrollTo(0,0);}};
-document.getElementById("seiten").onclick=function(e){var k=e.target.getAttribute("data-sec");if(k){sec=k;zeige();window.scrollTo(0,0);}};
-try{zeige();}catch(err){}
+var EN={
+n_apps:"Apps",n_about:"About",n_contact:"Contact",
+lead:"Software for iPhone, iPad and Mac. Clear, local and without tracking.",
+cta1:"Trebako on the App Store",cta2:"See all apps",
+apps_h:"Our apps",apps_s:"Two apps for everyday work in small businesses, practices and institutions. No user account, no advertising.",
+a1_st:"Stock &amp; expiry dates",
+a1_p:"Manages stock, batches and expiry dates with storages and sub-storages. The dashboard shows at a glance what is about to expire or needs reordering.",
+a1_tags:"<li>Storages &amp; sub-storages</li><li>Batches &amp; expiry dates</li><li>Reorder list</li><li>Barcode scanner</li><li>Stocktaking with scan</li><li>PDF reports</li><li>CSV import</li><li>iCloud sync (optional)</li>",
+a1_pl:"For iPhone, iPad and Mac.",a1_btn:"View on the App Store",a_priv:"Privacy",
+soon:"Coming soon",a2_st:"Bookkeeping &amp; invoicing",
+a2_p:"Invoices, quotes and bookings on a device you own. Receipts as photo or PDF, reports and exports for your tax adviser.",
+a2_tags:"<li>Invoices &amp; quotes</li><li>Bookings &amp; receipts</li><li>E-invoice (XRechnung, ZUGFeRD)</li><li>DATEV export</li><li>Mileage log &amp; time tracking</li><li>App lock with Face ID</li><li>iCloud sync</li>",
+a2_pl:"For iPhone, iPad and Mac.",
+v_h:"Your data stays with you",v_s:"Our apps are built so that we never receive your data in the first place.",
+v1_h:"Local first",v1_p:"All data is stored on your device. Syncing via iCloud is your choice and runs through your own account.",
+v2_h:"No tracking",v2_p:"No advertising, no analytics tools, no third-party software. No user account required.",
+v3_h:"Built for Apple",v3_p:"Native apps for iPhone, iPad and Mac, built for current operating systems.",
+u_h:"About Guhlemann Systems",
+u_p1:"Guhlemann Systems develops and publishes software for Apple devices. The developer and provider is Jonas Guhlemann from Bad Waldsee in Upper Swabia, Germany.",
+u_p2:"We build tools that solve one task cleanly: keeping track of stock, writing invoices, keeping data safely with you.",
+u_p3:"The contour lines in the logo show the Danube valley near Sigmaringen.",
+k_h:"Contact",k_p:"Questions about the apps or feedback?",
+f_imp:"Legal notice",f_priv:"Privacy"
+};
+var els=[].slice.call(document.querySelectorAll("[data-t]"));
+els.forEach(function(e){e.setAttribute("data-de",e.innerHTML);});
+var meta={de:{t:"Guhlemann Systems – Software für iPhone, iPad und Mac",b:"EN",a:"Guhlemann Systems – Logo mit Höhenlinien des Donautals"},en:{t:"Guhlemann Systems – Software for iPhone, iPad and Mac",b:"DE",a:"Guhlemann Systems – logo with contour lines of the Danube valley"}};
+var btn=document.getElementById("lang"),lang="de";
+function set(l){lang=l;document.documentElement.lang=l;
+els.forEach(function(e){var k=e.getAttribute("data-t");e.innerHTML=(l==="en"&&EN[k]!==undefined)?EN[k]:e.getAttribute("data-de");});
+document.title=meta[l].t;btn.textContent=meta[l].b;
+var im=document.querySelector(".hero img");if(im)im.alt=meta[l].a;
+[].slice.call(document.querySelectorAll('a[href^="rechtliches.html"]')).forEach(function(a){
+ var u=a.getAttribute("href").split("#"),h=u[1]||"";
+ h=h.replace(/^(finance-)?(en|privacy|datenschutz|impressum|legal-notice)$/,function(m,f){var s=/impressum|legal-notice/.test(m)?(l==="en"?"legal-notice":"impressum"):(l==="en"?"privacy":"datenschutz");return(f||"")+s;});
+ a.setAttribute("href",u[0]+"#"+h);});}
+btn.addEventListener("click",function(){set(lang==="de"?"en":"de");});
+if(!location.hash&&/^en/i.test(navigator.language||"")){set("en");}
 })();
 </script>
-</body></html>
+</body>
+</html>
