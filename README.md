@@ -4,7 +4,7 @@ Statische Website für GitHub Pages. Keine Build-Schritte, keine externen Dienst
 
 - `index.html` – Startseite (Logo, Apps, Über uns, Kontakt)
 - `rechtliches.html` – Datenschutz und Impressum für Trebako und Trebako Finance (bisherige `index.html`)
-- `assets/` – Logo (hell/dunkel), Favicon, Vorschaubild
+- Logo-, Icon- und Bilddateien (SVG/PNG/JPG) liegen direkt im Hauptverzeichnis
 
 Alte Links wie `…/#impressum`, `…/#en` oder `…/#finance-datenschutz` werden von der Startseite automatisch auf `rechtliches.html` umgeleitet.
 
